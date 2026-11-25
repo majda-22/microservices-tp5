@@ -1,0 +1,9 @@
+target/
+node_modules/
+.idea/
+*.log
+.env
+*.pid
+.playwright/
+__pycache__/
+*.pyc
