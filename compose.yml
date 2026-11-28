@@ -1,0 +1,15 @@
+name: majda-tp5
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:19.0.3
+    command: ["start-dev", "--import-realm"]
+    environment:
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:?Run scripts/prepare.py}
+      KC_HOSTNAME_URL: http://localhost:9080
+      JAVA_OPTS_APPEND: -XX:ActiveProcessorCount=2 -Xms128m -Xmx384m
+    ports: ["127.0.0.1:9080:8080"]
+    volumes: ["keycloak-data:/opt/keycloak/data", "./.runtime/realm:/opt/keycloak/data/import:ro"]
+    mem_limit: 768m
+volumes:
+  keycloak-data:

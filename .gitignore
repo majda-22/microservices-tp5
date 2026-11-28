@@ -7,3 +7,5 @@ node_modules/
 .playwright/
 __pycache__/
 *.pyc
+.runtime/
+frontend/dist/
