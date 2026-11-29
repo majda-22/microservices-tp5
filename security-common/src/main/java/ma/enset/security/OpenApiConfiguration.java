@@ -1,0 +1,4 @@
+package ma.enset.security;
+import org.springframework.context.annotation.Configuration;import io.swagger.v3.oas.annotations.*;import io.swagger.v3.oas.annotations.info.*;import io.swagger.v3.oas.annotations.enums.SecuritySchemeType;import io.swagger.v3.oas.annotations.security.*;
+@Configuration @OpenAPIDefinition(info=@Info(title="API sécurisées — Majda Ait Lamouden",version="1.0"),security=@SecurityRequirement(name="keycloak"))
+@SecurityScheme(name="keycloak",type=SecuritySchemeType.OAUTH2,flows=@OAuthFlows(authorizationCode=@OAuthFlow(authorizationUrl="http://localhost:9080/realms/bdcc-realm/protocol/openid-connect/auth",tokenUrl="http://localhost:9080/realms/bdcc-realm/protocol/openid-connect/token",scopes={@OAuthScope(name="openid",description="Identité"),@OAuthScope(name="profile",description="Profil")}))) public class OpenApiConfiguration {}
