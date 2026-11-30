@@ -1,0 +1,22 @@
+{
+  "name": "ma-majda-angular-client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --outfile=dist/main.js --sourcemap",
+    "start": "node serve.cjs"
+  },
+  "dependencies": {
+    "@angular/common": "20.3.0",
+    "@angular/compiler": "20.3.0",
+    "@angular/core": "20.3.0",
+    "@angular/platform-browser": "20.3.0",
+    "rxjs": "7.8.2",
+    "zone.js": "0.15.1",
+    "@angular/router": "20.3.0",
+    "keycloak-js": "19.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
