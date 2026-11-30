@@ -1,0 +1,3 @@
+package ma.enset.orders;
+import org.springframework.context.annotation.*;import org.springframework.boot.CommandLineRunner;import java.math.BigDecimal;import java.time.Instant;
+@Configuration public class DataInitializer {@Bean CommandLineRunner initialize(OrderRepository r){return args->{for(int n=1;n<=2;n++){Order o=new Order();o.setDate(Instant.now());o.setState(n==1?OrderState.CONFIRMED:OrderState.PENDING);for(int i=1;i<=2;i++){ProductItem item=new ProductItem();item.setOrder(o);item.setProductId((long)i);item.setQuantity(i*n);item.setUnitPrice(new BigDecimal(i==1?"8900.00":"2450.00"));o.getItems().add(item);}r.save(o);}};}}
