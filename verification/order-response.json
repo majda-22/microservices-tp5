@@ -1,0 +1,30 @@
+{
+  "state": "CONFIRMED",
+  "id": 1,
+  "date": "2026-12-12T16:03:56.228671Z",
+  "total": 13800.0,
+  "items": [
+    {
+      "quantity": 1,
+      "lineTotal": 8900.0,
+      "product": {
+        "id": 1,
+        "name": "Ordinateur portable",
+        "price": 8900.0,
+        "quantity": 12
+      },
+      "unitPrice": 8900.0
+    },
+    {
+      "quantity": 2,
+      "lineTotal": 4900.0,
+      "product": {
+        "id": 2,
+        "name": "Écran 27 pouces",
+        "price": 2450.0,
+        "quantity": 25
+      },
+      "unitPrice": 2450.0
+    }
+  ]
+}

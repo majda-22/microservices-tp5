@@ -1,0 +1,36 @@
+{
+  "access_header": {
+    "alg": "RS256",
+    "typ": "JWT",
+    "kid": "QJOoPqf6hTzPX8KxpkN5gutSyGqcockWWw5JPZlQS2I"
+  },
+  "access_claims": {
+    "iss": "http://localhost:9080/realms/bdcc-realm",
+    "preferred_username": "reader",
+    "aud": [
+      "inventory-service",
+      "order-service"
+    ],
+    "realm_access": {
+      "roles": [
+        "USER"
+      ]
+    },
+    "iat": 1797091495,
+    "exp": 1797091795,
+    "typ": "Bearer",
+    "scope": "openid email profile"
+  },
+  "refresh_header": {
+    "alg": "HS256",
+    "typ": "JWT",
+    "kid": "0d2fc08e-7ff0-4295-b5b9-c59ad5f81c4d"
+  },
+  "refresh_claims": {
+    "iss": "http://localhost:9080/realms/bdcc-realm",
+    "typ": "Refresh",
+    "iat": 1797091495,
+    "exp": 1797093295,
+    "scope": "openid email profile"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "verified_at_utc": "2026-12-12T16:04:58Z",
+  "checks": [
+    {
+      "test": "OIDC discovery matches configured realm",
+      "result": "PASS"
+    },
+    {
+      "test": "Password grant returns access and refresh tokens",
+      "result": "PASS"
+    },
+    {
+      "test": "Signed access token contains USER role and both audiences",
+      "result": "PASS"
+    },
+    {
+      "test": "Access and refresh lifetimes match initial realm configuration",
+      "result": "PASS",
+      "detail": {
+        "access_seconds": 300,
+        "refresh_seconds": 1800
+      }
+    },
+    {
+      "test": "Refresh grant rotates refresh token",
+      "result": "PASS"
+    },
+    {
+      "test": "Previously used refresh token rejected",
+      "result": "PASS"
+    },
+    {
+      "test": "Confidential client authenticates using client secret",
+      "result": "PASS"
+    },
+    {
+      "test": "Service account has assigned realm roles",
+      "result": "PASS"
+    },
+    {
+      "test": "Wrong client secret rejected",
+      "result": "PASS"
+    },
+    {
+      "test": "Realm token settings updated through administration API",
+      "result": "PASS"
+    },
+    {
+      "test": "New tokens reflect changed access and refresh durations",
+      "result": "PASS",
+      "detail": {
+        "access_seconds": 120,
+        "refresh_seconds": 900
+      }
+    },
+    {
+      "test": "Initial token settings restored",
+      "result": "PASS"
+    },
+    {
+      "test": "Anonymous products request rejected",
+      "result": "PASS"
+    },
+    {
+      "test": "Anonymous orders request rejected",
+      "result": "PASS"
+    },
+    {
+      "test": "USER reads protected inventory",
+      "result": "PASS"
+    },
+    {
+      "test": "USER reads protected orders",
+      "result": "PASS"
+    },
+    {
+      "test": "Feign relays JWT to protected inventory and enriches order",
+      "result": "PASS"
+    },
+    {
+      "test": "Resource server maps token principal and realm role",
+      "result": "PASS"
+    },
+    {
+      "test": "USER product write forbidden",
+      "result": "PASS"
+    },
+    {
+      "test": "ADMIN creates product",
+      "result": "PASS"
+    },
+    {
+      "test": "ADMIN updates product",
+      "result": "PASS"
+    },
+    {
+      "test": "USER deletion forbidden",
+      "result": "PASS"
+    },
+    {
+      "test": "ADMIN deletes product",
+      "result": "PASS"
+    },
+    {
+      "test": "ADMIN input remains subject to validation",
+      "result": "PASS"
+    },
+    {
+      "test": "Client credentials token accesses interservice workflow",
+      "result": "PASS"
+    },
+    {
+      "test": "Forged role claim rejected by JWT signature validation",
+      "result": "PASS"
+    },
+    {
+      "test": "Valid signature with wrong audience rejected",
+      "result": "PASS"
+    },
+    {
+      "test": "CORS preflight permits Angular origin on 8587",
+      "result": "PASS"
+    },
+    {
+      "test": "Public OpenAPI describes OAuth2 PKCE client on 8587",
+      "result": "PASS"
+    },
+    {
+      "test": "CORS preflight permits Angular origin on 8588",
+      "result": "PASS"
+    },
+    {
+      "test": "Public OpenAPI describes OAuth2 PKCE client on 8588",
+      "result": "PASS"
+    }
+  ]
+}
